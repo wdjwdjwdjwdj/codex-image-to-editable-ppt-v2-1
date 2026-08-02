@@ -31,6 +31,35 @@ do not, by themselves, constitute a finished v2.1 refined delivery.
 - Fail-closed delivery-validation reports
 - Deterministic batch summaries and merged baseline decks
 
+## Examples
+
+### Case 01 — C-S-H Neuroevolution Academic Slide
+
+The image supplied second is the original flattened slide. The image supplied
+first shows the v2.1 reconstruction in PowerPoint, where selection outlines and
+handles demonstrate that the page contains independently editable objects.
+
+<table>
+  <tr>
+    <th width="50%">Original flattened slide</th>
+    <th width="50%">Editable PowerPoint result</th>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="examples/case-01-csh-neuroevolution-slide/original-slide.png">
+        <img src="examples/case-01-csh-neuroevolution-slide/original-slide.png" alt="Original flattened academic slide" width="100%">
+      </a>
+    </td>
+    <td width="50%">
+      <a href="examples/case-01-csh-neuroevolution-slide/editable-powerpoint-view.png">
+        <img src="examples/case-01-csh-neuroevolution-slide/editable-powerpoint-view.png" alt="Editable PowerPoint result with independently selectable objects" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
+
+[View the case details](examples/case-01-csh-neuroevolution-slide/).
+
 ## Repository Layout
 
 The actual Codex skill is stored under:
