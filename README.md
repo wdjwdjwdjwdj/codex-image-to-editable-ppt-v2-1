@@ -60,6 +60,33 @@ handles demonstrate that the page contains independently editable objects.
 
 [View the case details](examples/case-01-csh-neuroevolution-slide/).
 
+### Case 02 — C-S-H Three Challenges Academic Slide
+
+The image supplied second is the original flattened slide. The image supplied
+first shows the v2.1 reconstruction in PowerPoint, where selection outlines and
+handles demonstrate that the page contains independently editable objects.
+
+<table>
+  <tr>
+    <th width="50%">Original flattened slide</th>
+    <th width="50%">Editable PowerPoint result</th>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="examples/case-02-csh-three-challenges-slide/original-slide.png">
+        <img src="examples/case-02-csh-three-challenges-slide/original-slide.png" alt="Original flattened C-S-H three challenges academic slide" width="100%">
+      </a>
+    </td>
+    <td width="50%">
+      <a href="examples/case-02-csh-three-challenges-slide/editable-powerpoint-view.png">
+        <img src="examples/case-02-csh-three-challenges-slide/editable-powerpoint-view.png" alt="Editable PowerPoint result for the C-S-H three challenges slide" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
+
+[View the case details](examples/case-02-csh-three-challenges-slide/).
+
 ## Repository Layout
 
 The actual Codex skill is stored under:
