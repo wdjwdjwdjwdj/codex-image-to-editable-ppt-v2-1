@@ -18,6 +18,8 @@ rebuild strategy:
 The automated decomposition scripts provide a baseline and review evidence. They
 do not, by themselves, constitute a finished v2.1 refined delivery.
 
+具体展示见这个链接：[点击前往抖音观看](https://v.douyin.com/kEuzE5mgFko/)
+
 ## What It Produces
 
 - Immutable source page images
