@@ -20,6 +20,19 @@ rebuild strategy:
 The automated decomposition scripts provide a baseline and review evidence. They
 do not, by themselves, constitute a finished v2.1 refined delivery.
 
+## Choosing Between V1 and V2
+
+- **[V1: token-efficient edition](https://github.com/wiltonesten-web/codeximage-to-editable-ppt-v1).**
+  It primarily crops and reuses complex source images while rebuilding text and
+  simple structure as editable objects. It uses fewer tokens and less processing
+  time, making it suitable for routine lab meetings, internal presentations, and
+  quick slide preparation.
+- **V2: refined edition.** It applies stricter visual and structural refinement.
+  Complex images may be repaired with `imagegen`, cleaned to reconstruct
+  backgrounds, or even redrawn when necessary. It is intended for formal
+  defenses, external presentations, and high-fidelity delivery, but generally
+  requires more tokens and processing time.
+
 Tutorial and showcase video: [watch on Douyin](https://v.douyin.com/kEuzE5mgFko/)
 
 ## What It Produces
