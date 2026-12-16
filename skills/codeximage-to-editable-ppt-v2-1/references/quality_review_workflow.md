@@ -19,6 +19,8 @@ Use this workflow for every refined slide. Complete the review against the Power
 
 ## 3. Check native structure
 
+For an offline inventory of actual PPTX text objects, tables, chart parts, and large bitmap placements, see [PPTX structure evidence](pptx_structure_report.md). It cannot replace the rendered/source checks below.
+
 1. Confirm panels, bands, borders, lines, dividers, arrows, badges, and simple symbols are native PowerPoint objects.
 2. Reject simple structure embedded inside semantic PNG assets.
 3. Compare fill, stroke, radius, shadow, and spacing with the source; do not accept unrequested redesign.
